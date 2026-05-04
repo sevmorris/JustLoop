@@ -52,6 +52,11 @@ echo ""
 # Create distribution package
 echo "Creating distribution package..."
 
+# Update README download link
+echo "Updating README download link to v${VERSION}..."
+sed -i '' "s|JustLoop-v[0-9][0-9.]*\.dmg|JustLoop-v${VERSION}.dmg|g" README.md
+sed -i '' "s|JustLoop v[0-9][0-9.]*|JustLoop v${VERSION}|g" README.md
+
 # Copy app to dist folder
 cp -R "${APP_PATH}" "${DIST_DIR}/"
 
