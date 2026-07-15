@@ -46,6 +46,14 @@ final class LoopEngine: ObservableObject {
         applyGain()
     }
 
+    // nonisolated: with SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor the implicit
+    // deinit would be MainActor-isolated, and macOS 15's isolated-deinit runtime
+    // (swift_task_deinitOnExecutor, reached via the back-deploy shim) malloc-aborts
+    // tearing down its task-local scope when the last release happens outside a
+    // task — e.g. this @StateObject being discarded at app teardown.
+    // Nothing in teardown needs the actor, so opt out.
+    nonisolated deinit {}
+
     private func reconnectPlayer(with format: AVAudioFormat) {
         // Skip reconnect if format hasn't changed
         if let current = currentFormat,
