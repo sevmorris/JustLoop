@@ -12,8 +12,8 @@ readonly DIST_DIR="dist"
 # Extract version from project file
 VERSION=$(grep MARKETING_VERSION "$PROJECT/project.pbxproj" | head -1 | sed 's/.*MARKETING_VERSION = \([^;]*\);.*/\1/' | xargs)
 readonly VERSION
-readonly DMG_NAME="${APP_NAME}-${VERSION}.dmg"
-readonly ZIP_NAME="${APP_NAME}-${VERSION}.zip"
+readonly DMG_NAME="${APP_NAME}-v${VERSION}.dmg"
+readonly ZIP_NAME="${APP_NAME}-v${VERSION}.zip"
 
 echo "=========================================="
 echo "Building ${APP_NAME} v${VERSION} for distribution"
