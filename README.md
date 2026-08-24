@@ -14,7 +14,7 @@ JustLoop is intentionally minimal. It does one thing — loops audio — and get
 
 ## Download
 
-**[JustLoop v1.3 (DMG)](https://github.com/sevmorris/JustLoop/releases/latest/download/JustLoop-v1.3.dmg)**
+**[JustLoop v1.4 (DMG)](https://github.com/sevmorris/JustLoop/releases/latest/download/JustLoop-v1.4.dmg)**
 
 > ⚠️ **Important — Read Before First Launch**
 >
