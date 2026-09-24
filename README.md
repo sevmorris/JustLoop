@@ -6,6 +6,8 @@
 
 **Audio Looper for macOS**
 
+> **Retired on 2026-09-24.** JustLoop gets no further updates, and this repository is archived and kept for reference. Its last release, v1.4, stays downloadable, and it has no successor.
+
 Drop an audio file and it loops. That's it.
 
 ## Design Philosophy
